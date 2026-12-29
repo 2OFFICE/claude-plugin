@@ -31,7 +31,8 @@ claude mcp add --transport http 2office https://mcp.2office.online/mcp --header 
 
 ## Qué trae
 
-- Habilidades: `/2office:mapear-proceso`, `/2office:transformar-proceso`, `/2office:operar-proceso`, `/2office:estado-proyecto`, `/2office:mis-creditos`.
+- Habilidades: `/2office:asi-se-trabaja` (el orden de trabajo: memoria, crear, visto bueno, ejecutar y registrar), `/2office:mapear-proceso`, `/2office:transformar-proceso`, `/2office:operar-proceso`, `/2office:estado-proyecto`, `/2office:mis-creditos`.
 - Herramientas del conector (15): lectura — `quien_soy`, `listar_procesos`, `ver_proceso`, `ver_organigrama`, `listar_proyectos`, `listar_tareas`, `buscar_conocimiento`, `leer_conocimiento`, `ver_creditos`, `ver_base`; escritura (siempre piden tu confirmación) — `guardar_proceso`, `editar_fila`, `borrar_fila` (solo filas de la base de un proceso), `confirmar_propuesta_agente`, `pedir_al_agente`.
+- Solo en empresas donde 2office lo activó (en prueba): crear filas, tareas, documentos y agentes, pedir el visto bueno de una acción y registrar lo que se hizo.
 
 Este repositorio contiene SOLO el plugin (sin el código de 2office).
